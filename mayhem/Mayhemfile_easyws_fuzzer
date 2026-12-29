@@ -1,0 +1,9 @@
+project: savantenvs/easywsclient
+target: easyws_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/easyws_fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/easyws_fuzzer
+    libfuzzer: true
+    timeout: 5
